@@ -1,0 +1,21 @@
+[package]
+name = "pocsuite-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Remote vulnerability testing framework with POC engine in Rust — port of Pocsuite3 (Python)"
+license = "MIT"
+keywords = ["s, e, c, u, r, i, t, y, ,,  , v, u, l, n, e, r, a, b, i, l, i, t, y, ,,  , p, o, c, ,,  , s, c, a, n, n, e, r, ,,  , p, o, c, s, u, i, t, e"]
+categories = ["network-programming, command-line-utilities"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "gzip"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+anyhow = "1"
+futures = "0.3"
+
+[dev-dependencies]
+tokio-test = "0.4"
